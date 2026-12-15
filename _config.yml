@@ -1,4 +1,7 @@
-theme: jekyll-theme-time-machine
-site.name: Web-dev, Martech & Blogging
-title: Web-Development, Marketing technology & Blogging
+theme: jekyll-theme-leap-day
+title: WebDev & Engineering | Dziamid Harbatsevich
+description: Web-Development & Software Engineering Portfolio by Dziamid Harbatsevich
+site.name: WebDev & Engineering | Dziamid Harbatsevich
+url: "https://dziamid-harbatsevich.github.io/"
+baseurl: ""
 favicon: (favicon.ico)
