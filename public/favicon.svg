@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <linearGradient id="edge-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#34d399" />
+      <stop offset="100%" stop-color="#22d3ee" />
+    </linearGradient>
+    <style>
+      .shell { fill: #020617; stroke: #1e293b; }
+      .trace { stroke: #475569; }
+      .core { fill: #0f172a; stroke: url(#edge-grad); }
+      @media (prefers-color-scheme: light) {
+        .shell { fill: #f8fafc; stroke: #cbd5e1; }
+        .trace { stroke: #94a3b8; }
+        .core { fill: #ffffff; stroke: #059669; }
+      }
+    </style>
+  </defs>
+
+  <rect class="shell" x="3" y="3" width="58" height="58" rx="16" stroke-width="2" />
+
+  <!-- Dual-pool routing paths -->
+  <path
+    class="trace"
+    d="M16 32 H26 L36 20 H48 M26 32 L36 44 H48"
+    fill="none"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Active L7 highlighted path -->
+  <path
+    d="M16 32 H26 L36 20 H48"
+    fill="none"
+    stroke="#34d399"
+    stroke-width="2.6"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+
+  <!-- Ingress router diamond -->
+  <polygon class="core" points="16,25 23,32 16,39 9,32" stroke-width="2.2" />
+
+  <!-- Local pool node (top-right, emerald) -->
+  <circle cx="48" cy="20" r="4.5" fill="#10b981" />
+
+  <!-- Cloud pool node (bottom-right, cyan) -->
+  <circle cx="48" cy="44" r="4.5" fill="#06b6d4" />
+</svg>

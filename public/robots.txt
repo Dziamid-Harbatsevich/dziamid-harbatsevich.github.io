@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://dziamid-harbatsevich.github.io/sitemap.xml

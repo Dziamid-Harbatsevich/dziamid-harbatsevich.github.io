@@ -1,0 +1,21 @@
+# Dziamid Harbatsevich — Staff / Principal Software Engineer
+
+> Staff / Principal Software Engineer with 15+ years of commercial experience architecting high-throughput APIs, stateful worker runtimes, and distributed systems across Go, PHP (OpenSwoole, Laravel, Symfony), and TypeScript / React.
+
+## Core Positioning & Availability
+- Target Roles: Staff Software Engineer, Principal Software Engineer, Principal Backend / Platform Architect
+- Location & Work Mode: Minsk, Belarus (UTC+3) · Open to Remote (Global) or Relocation
+- Canonical Portfolio: https://dziamid-harbatsevich.github.io/
+- GitHub: https://https://github.com
+- LinkedIn: https://https://linkedin.com
+
+## Featured Engineering Systems
+- Hybrid Edge-to-HomeLab Distributed Portfolio Platform (https://https://github.com): Go 1.27 L7 router + core-edge Valkey cache tier + PHP 8.6 OpenSwoole / Laravel 13 control plane + PostgreSQL 19 + RabbitMQ 4.4 + ClickHouse.
+- Idempotent Webhook Inspector & Exponential-Backoff Replay Engine: Constant-time HMAC-SHA256 verification, Valkey idempotency keys, RabbitMQ dead-letter retry topologies, and per-hop ClickHouse telemetry.
+- digital-rain-canvas (https://https://github.com): Zero-dependency, high-DPI HTML5 Canvas engine with TypedArray Structure-of-Arrays state, offscreen glyph sprite atlas, and sub-5ms cold boot.
+- Engineering Knowledge Base (https://https://github.com): System design notes covering OpenAPI 3.1 contract-first development, observability (OpenTelemetry, Prometheus, Pyroscope), and distributed messaging.
+
+## Education & Verified Credentials
+- Belarusian State University of Informatics and Radioelectronics (BSUIR)
+- SmartBear SwaggerHub API Designer, API Owner, and API Consumer Certifications (2021)
+- SmartBear ReadyAPI Test Engineering Certification (2021)

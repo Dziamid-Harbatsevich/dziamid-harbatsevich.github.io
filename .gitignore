@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+
+# Build outputs (SPA, VitePress /docs, Storybook /ui)
+dist/
+dist-ssr/
+storybook-static/
+.vitepress/dist/
+.vitepress/cache/
+
+# Environment overrides (keep .env.example tracked)
+.env
+.env.local
+.env.*.local
+
+# Testing & coverage
+coverage/
+.vitest/
+
+# Logs & caches
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+*.tsbuildinfo
+.eslintcache
+
+# Editor & OS artifacts
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
