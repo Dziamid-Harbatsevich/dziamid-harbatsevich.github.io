@@ -20,7 +20,7 @@ export interface HiringApiConfig {
 
 const DEFAULT_CONFIG: HiringApiConfig = {
   mode: import.meta.env.VITE_API_MODE === 'live' ? 'live' : 'mock',
-  baseUrl: (import.meta.env.VITE_API_BASE_URL ?? 'http://localhost:8080').replace(/\/+$/, ''),
+  baseUrl: (import.meta.env.VITE_API_BASE_URL ?? '').replace(/\/+$/, ''),
 };
 
 function parseTargetPool(raw: string | null): TargetPool {
