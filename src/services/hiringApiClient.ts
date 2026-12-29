@@ -256,22 +256,37 @@ export class HiringApiClient {
 
     const latencyMs = Math.max(1, Math.round(performance.now() - startedAt));
     if (!response.ok) {
-      throw new Error(`Inquiry submission failed (HTTP ${response.status})`);
+      let detail = `Inquiry submission failed (HTTP ${response.status})`;
+      try {
+        const errBody = (await response.json()) as { error?: string };
+        if (errBody.error) {
+          detail = errBody.error;
+        }
+      } catch {
+        // Ignore non-JSON error bodies
+      }
+      throw new Error(detail);
     }
 
-    const created = (await response.json()) as { id: string; status?: string; received_at?: string };
+    const servedByPool = parseTargetPool(response.headers.get('X-Target-Pool'));
+    const created = (await response.json()) as {
+      id: string;
+      status?: string;
+      created_at?: string;
+      received_at?: string;
+    };
     return {
       payload: {
         inquiry_id: String(created.id),
         status: created.status ?? 'new',
         tenant: 'hiring',
-        stored_on: 'local',
-        queued_for_sync: false,
-        received_at: created.received_at ?? new Date().toISOString(),
+        stored_on: servedByPool === 'local_pool' ? 'local' : 'cloud',
+        queued_for_sync: servedByPool === 'cloud_pool',
+        received_at: created.created_at ?? created.received_at ?? new Date().toISOString(),
       },
       telemetry: {
         requestedTarget: target,
-        servedByPool: parseTargetPool(response.headers.get('X-Target-Pool')),
+        servedByPool,
         routingReason: response.headers.get('X-Routing-Reason') ?? 'inquiry_accepted',
         fallbackTriggered: response.headers.get('X-Routing-Fallback') === 'true',
         cacheStatus: 'BYPASS',
