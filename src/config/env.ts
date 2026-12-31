@@ -28,7 +28,7 @@ export const APP_ENV = {
   lastName,
   authorGithubUrl,
   githubHandle,
-  githubDisplay: `https://github.com{githubHandle}`,
+  githubDisplay: 'https://github.com/' + githubHandle,
   authorLinkedinUrl: requireEnv('VITE_AUTHOR_LINKEDIN_URL').replace(/\/+$/, ''),
   defaultRoleFocus: requireEnv('VITE_DEFAULT_ROLE_FOCUS'),
   defaultDocsPath: requireEnv('VITE_DEFAULT_DOCS_PATH'),
