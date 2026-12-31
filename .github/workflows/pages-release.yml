@@ -43,11 +43,23 @@ jobs:
             VITE_API_MODE
             VITE_API_BASE_URL
             VITE_DEFAULT_BACKEND_TARGET
+            VITE_SITE_URL
             VITE_AUTHOR_NAME
+            VITE_FIRST_NAME
+            VITE_LAST_NAME
+            VITE_GITHUB_HANDLE
+            VITE_TWITTER_HANDLE
             VITE_AUTHOR_GITHUB_URL
             VITE_AUTHOR_LINKEDIN_URL
             VITE_DEFAULT_ROLE_FOCUS
             VITE_DEFAULT_DOCS_PATH
+            VITE_AVATAR_URL
+            VITE_UNIVERSITY_NAME
+            VITE_LOCATION_CITY
+            VITE_LOCATION_COUNTRY
+            VITE_EXPERIENCE_YEARS
+            VITE_EDUCATION_BADGE
+            VITE_PUBLIC_REPOS_BADGE
           )
           for var in "${REQUIRED_VARS[@]}"; do
             val="${!var:-}"

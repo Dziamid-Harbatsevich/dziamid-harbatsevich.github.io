@@ -1,3 +1,4 @@
+import { APP_ENV } from '@/config/env';
 import { observer } from 'mobx-react-lite';
 import { usePortfolioStore } from '@/stores/StoreContext';
 
@@ -48,12 +49,12 @@ export const HeroSection = observer(function HeroSection() {
             </a>
 
             <a
-              href="https://github.com/Dziamid-Harbatsevich"
+              href={APP_ENV.authorGithubUrl}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-1.5 px-3 py-2 font-mono text-xs text-slate-400 transition hover:text-emerald-300"
             >
-              <span>github.com/Dziamid-Harbatsevich</span>
+              <span>{APP_ENV.githubDisplay}</span>
               <span aria-hidden="true">↗</span>
             </a>
           </div>
@@ -61,7 +62,7 @@ export const HeroSection = observer(function HeroSection() {
           <dl className="mt-9 grid grid-cols-2 gap-3 border-t border-slate-800/80 pt-6 sm:grid-cols-4">
             <div>
               <dt className="font-mono text-[11px] text-slate-400">Experience</dt>
-              <dd className="mt-0.5 text-sm font-semibold text-white">15+ Years</dd>
+              <dd className="mt-0.5 text-sm font-semibold text-white">{APP_ENV.experienceYears}</dd>
             </div>
             <div>
               <dt className="font-mono text-[11px] text-slate-400">Core Stack</dt>
@@ -69,11 +70,11 @@ export const HeroSection = observer(function HeroSection() {
             </div>
             <div>
               <dt className="font-mono text-[11px] text-slate-400">Education</dt>
-              <dd className="mt-0.5 text-sm font-semibold text-white">BSUIR Engineering</dd>
+              <dd className="mt-0.5 text-sm font-semibold text-white">{APP_ENV.educationBadge}</dd>
             </div>
             <div>
               <dt className="font-mono text-[11px] text-slate-400">Open Source</dt>
-              <dd className="mt-0.5 text-sm font-semibold text-cyan-300">80+ Public Repos</dd>
+              <dd className="mt-0.5 text-sm font-semibold text-cyan-300">{APP_ENV.publicReposBadge}</dd>
             </div>
           </dl>
         </div>

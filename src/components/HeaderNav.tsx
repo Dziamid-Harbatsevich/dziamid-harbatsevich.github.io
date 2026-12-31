@@ -3,6 +3,7 @@ import { useEffect, useRef } from 'react';
 import { BackendSwitcherPill } from '@/components/BackendSwitcherPill';
 import { BrandMark } from '@/components/BrandMark';
 import { usePortfolioStore } from '@/stores/StoreContext';
+import { APP_ENV } from '@/config/env'
 
 export const HeaderNav = observer(function HeaderNav() {
   const store = usePortfolioStore();
@@ -33,7 +34,7 @@ export const HeaderNav = observer(function HeaderNav() {
             <div>
               <div className="flex items-center gap-2">
                 <span className="text-sm font-semibold tracking-tight text-white">
-                  Dziamid Harbatsevich
+                  {APP_ENV.authorName}
                 </span>
                 {!telemetry.isOrganicReferral && (
                   <span
@@ -45,7 +46,7 @@ export const HeaderNav = observer(function HeaderNav() {
                 )}
               </div>
               <p className="font-mono text-[11px] text-slate-400">
-                Staff / Principal Software Engineer
+                {APP_ENV.defaultRoleFocus}
               </p>
             </div>
           </a>
