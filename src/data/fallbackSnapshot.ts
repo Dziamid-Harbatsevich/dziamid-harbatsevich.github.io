@@ -26,8 +26,8 @@ export const FALLBACK_HIRING_PROJECTS: readonly HiringProjectDTO[] = [
     architecture_notes:
       'Implements a One-Way Cross-Traffic Firewall inside edge-router-go via Nginx auth_request, isolating personal hiring traffic from B2B funnels. Uses HMAC-SHA256 signed store-and-forward sync batches over Tailscale with an automated cellular quota shield that gracefully degrades local routing to cloud fallback without dropping writes.',
     links: {
-      github_repo: 'https://github.com',
-      live_demo: 'https://github.io',
+      github_repo: 'https://github.com/Dziamid-Harbatsevich/dziamid-harbatsevich.github.io',
+      live_demo: 'https://dziamid-harbatsevich.github.io/',
       stack_notes_path: '/docs/architecture/blueprints/',
     },
     interactive_lab_id: 'edge-router-telemetry',
@@ -57,7 +57,7 @@ export const FALLBACK_HIRING_PROJECTS: readonly HiringProjectDTO[] = [
     architecture_notes:
       'Decouples ingress acknowledgement (202 Accepted in < 6 ms) from downstream delivery via RabbitMQ dead-letter exchanges with jittered exponential backoff. Stores immutable request/response headers, status transitions, and latency histograms in ClickHouse while exposing one-click single and bulk replay controls.',
     links: {
-      github_repo: 'https://github.com',
+      github_repo: 'https://github.com/Dziamid-Harbatsevich/portfolio-platform',
       live_demo: null,
       stack_notes_path: '/docs/architecture/system-design/',
     },
@@ -86,8 +86,8 @@ export const FALLBACK_HIRING_PROJECTS: readonly HiringProjectDTO[] = [
     architecture_notes:
       'Eliminates GC pauses in 60–120Hz render loops using pre-allocated typed arrays and offscreen glyph atlases. Supports real-time telemetry modulation and automatic Page Visibility standby throttling so ambient visualizations never starve foreground application threads.',
     links: {
-      github_repo: 'https://github.com',
-      live_demo: 'https://github.io',
+      github_repo: 'https://github.com/Dziamid-Harbatsevich/digital-rain-extension',
+      live_demo: 'https://dziamid-harbatsevich.github.io/digital-rain-canvas',
       stack_notes_path: '/docs/frontend/',
     },
     interactive_lab_id: 'canvas-telemetry-engine',
@@ -106,7 +106,7 @@ export const FALLBACK_HIRING_POSTS: readonly HiringPostDTO[] = [
     author: {
       name: 'Dziamid Harbatsevich',
       github_url: 'https://github.com/Dziamid-Harbatsevich',
-      linkedin_url: 'https://linkedin.com',
+      linkedin_url: 'https://linkedin.com/in/dziamid-harbatsevich',
     },
     tags: ['PHP 8.6', 'OpenSwoole', 'RoadRunner', 'High-Throughput APIs'],
     reading_time_minutes: 8,
@@ -122,7 +122,7 @@ export const FALLBACK_HIRING_POSTS: readonly HiringPostDTO[] = [
     author: {
       name: 'Dziamid Harbatsevich',
       github_url: 'https://github.com/Dziamid-Harbatsevich',
-      linkedin_url: 'https://linkedin.com',
+      linkedin_url: 'https://linkedin.com/in/dziamid-harbatsevich',
     },
     tags: ['Go 1.27', 'OpenAPI 3.1', 'Edge Routing', 'Security'],
     reading_time_minutes: 7,

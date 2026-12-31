@@ -43,7 +43,7 @@ export interface HiringProjectDTO {
 export interface PostAuthor {
   readonly name: 'Dziamid Harbatsevich';
   readonly github_url: 'https://github.com/Dziamid-Harbatsevich';
-  readonly linkedin_url: 'https://linkedin.com';
+  readonly linkedin_url: 'https://linkedin.com/in/dziamid-harbatsevich';
 }
 
 export interface HiringPostDTO {
