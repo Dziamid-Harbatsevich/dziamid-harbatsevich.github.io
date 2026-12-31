@@ -1,11 +1,36 @@
 import { observer } from 'mobx-react-lite';
 import { usePortfolioStore } from '@/stores/StoreContext';
 
-const RELEVANT_CREDENTIALS: readonly { readonly title: string; readonly issuer: string; readonly year: string }[] = [
-  { title: 'SwaggerHub API Designer', issuer: 'SmartBear', year: '2021' },
-  { title: 'SwaggerHub API Owner', issuer: 'SmartBear', year: '2021' },
-  { title: 'SwaggerHub API Consumer', issuer: 'SmartBear', year: '2021' },
-  { title: 'ReadyAPI Test Engineering', issuer: 'SmartBear', year: '2021' },
+const RELEVANT_CREDENTIALS: readonly {
+  readonly title: string;
+  readonly issuer: string;
+  readonly year: string;
+  readonly href: string;
+}[] = [
+  {
+    title: 'SwaggerHub API Designer',
+    issuer: 'SmartBear',
+    year: '2021',
+    href: '/certificates/2021_certificate_SwaggerHub-API-Designer.pdf',
+  },
+  {
+    title: 'SwaggerHub API Owner',
+    issuer: 'SmartBear',
+    year: '2021',
+    href: '/certificates/2021_certificate_SwaggerHub-API-Owner.pdf',
+  },
+  {
+    title: 'SwaggerHub API Consumer',
+    issuer: 'SmartBear',
+    year: '2021',
+    href: '/certificates/2021_certificate_SwaggerHub-API-Consumer.pdf',
+  },
+  {
+    title: 'ReadyAPI Test Engineering',
+    issuer: 'SmartBear',
+    year: '2021',
+    href: '/certificates/2021_certificate_ReadyAPI-Test-Introductory-Training.pdf',
+  },
 ];
 
 export const EngineeringNotesSection = observer(function EngineeringNotesSection() {
@@ -77,15 +102,24 @@ export const EngineeringNotesSection = observer(function EngineeringNotesSection
 
             <ul className="mt-4 space-y-2.5">
               {RELEVANT_CREDENTIALS.map((cred) => (
-                <li
-                  key={cred.title}
-                  className="flex items-center justify-between rounded-xl border border-slate-800/80 bg-slate-900/60 px-3 py-2 text-xs"
-                >
-                  <div>
-                    <p className="font-medium text-slate-100">{cred.title}</p>
-                    <p className="font-mono text-[11px] text-slate-400">{cred.issuer}</p>
-                  </div>
-                  <span className="font-mono text-[11px] text-emerald-300">{cred.year}</span>
+                <li key={cred.title}>
+                  <a
+                    href={cred.href}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="group flex items-center justify-between rounded-xl border border-slate-800/80 bg-slate-900/60 px-3 py-2 text-xs transition hover:border-emerald-500/40 hover:bg-slate-900"
+                  >
+                    <div>
+                      <p className="font-medium text-slate-100 group-hover:text-emerald-200">
+                        {cred.title}
+                      </p>
+                      <p className="font-mono text-[11px] text-slate-400">{cred.issuer}</p>
+                    </div>
+                    <span className="inline-flex items-center gap-1 font-mono text-[11px] text-emerald-300">
+                      <span>{cred.year}</span>
+                      <span aria-hidden="true">↗</span>
+                    </span>
+                  </a>
                 </li>
               ))}
             </ul>

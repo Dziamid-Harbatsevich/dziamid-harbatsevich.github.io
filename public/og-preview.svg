@@ -15,8 +15,8 @@
   <rect x="36" y="36" width="1128" height="558" rx="28" fill="none" stroke="#1e293b" stroke-width="2" />
   <rect x="76" y="76" width="68" height="68" rx="16" fill="#064e3b" fill-opacity="0.35" stroke="#10b981" stroke-opacity="0.6" stroke-width="2" />
   <path d="M88 110 H98 L108 97 H124 M98 110 L108 123 H124" fill="none" stroke="#34d399" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><polygon points="88,103 95,110 88,117 81,110" fill="#020617" stroke="#6ee7b7" stroke-width="2.2" /><circle cx="124" cy="97" r="4.5" fill="#10b981" /><circle cx="124" cy="123" r="4.5" fill="#06b6d4" />
-  <text x="166" y="104" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">Dziamid Harbatsevich</text>
-  <text x="166" y="132" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">dziamid-harbatsevich.github.io</text>
+  <text x="166" y="104" fill="#f8fafc" font-family="system-ui, -apple-system, sans-serif" font-size="24" font-weight="700">%VITE_AUTHOR_NAME%</text>
+  <text x="166" y="132" fill="#94a3b8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18">%VITE_GITHUB_HANDLE%.github.io</text>
 
   <text x="76" y="248" fill="url(#accent)" font-family="system-ui, -apple-system, sans-serif" font-size="54" font-weight="800">Staff / Principal Software Engineer</text>
   <text x="76" y="312" fill="#e2e8f0" font-family="system-ui, -apple-system, sans-serif" font-size="32" font-weight="600">High-Throughput APIs &amp; Distributed Systems Architecture</text>
