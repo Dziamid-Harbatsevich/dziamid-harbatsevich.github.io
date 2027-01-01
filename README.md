@@ -70,6 +70,35 @@ npm run verify
 
 ---
 
+## Featured Repositories & Ecosystem
+
+### Core Architecture, Systems & Tooling
+
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| **[`dziamid-harbatsevich.github.io`](https://dziamid-harbatsevich.github.io)** | Static edge engineering portfolio & live multi-node routing control plane (`Auto \| Cloud \| Local`) | React 19, TypeScript, MobX, Vite, Tailwind CSS |
+| **[`kb-notes` (Stack Notes)](https://github.com/Dziamid-Harbatsevich/`kb-notes)** | Bilingual (EN/RU) Software Architecture, Distributed Systems & Full-Stack reference (`290+` modules, [live site](https://github.io)) | VitePress, MiniSearch, CI Quality Gates |
+| **[`mcp-web-search`](https://github.com/Dziamid-Harbatsevich/mcp-web-search)** | Model Context Protocol (MCP) server exposing web search capabilities for autonomous AI agent workflows | Go, MCP, HTTP/JSON-RPC |
+| **[`go-ultimate-masterclass-book`](https://github.com/Dziamid-Harbatsevich/go-ultimate-masterclass-book)** | Production Go REST API & MySQL architectural guide covering concurrency, connection pools, Docker & observability | Go, MySQL, Docker, Structured Logging |
+| **[`digital-rain-canvas`](https://github.com/Dziamid-Harbatsevich/digital-rain-canvas)** | Zero-dependency high-DPI HTML5 Canvas digital rain engine with stateful glyph fading & GPU standby mode | TypeScript, HTML5 Canvas |
+| **[`digital-rain-extension`](https://github.com/Dziamid-Harbatsevich/digital-rain-extension)** | Sub-5ms cold-boot Manifest V3 New Tab browser extension powered by `digital-rain-canvas` | TypeScript, WebExtensions API |
+| **[`docker-wp-laravel-nextjs`](https://github.com/Dziamid-Harbatsevich/docker-wp-laravel-nextjs)** | Multi-service local Docker orchestration boilerplate with Nginx reverse proxy routing Next.js, Laravel & WordPress (`backend-api`, `frontend-ui`) | Docker Compose, Nginx, Laravel, Next.js |
+
+### Additional Domain & Systems Work
+
+| Repository | Description | Stack |
+| :--- | :--- | :--- |
+| **[`trains-schedule`](https://github.com/Dziamid-Harbatsevich/trains-schedule)** | Train timetable lookup and schedule management backend service | PHP |
+| **[`clike`](https://github.com/Dziamid-Harbatsevich/clike)** | Developer CLI utility for server administration and automated project backups | PHP CLI |
+| **[`ordering`](https://github.com/Dziamid-Harbatsevich/ordering)** | RESTful CRUD API service for order lifecycle management | PHP |
+| **[`zend-lab`](https://github.com/Dziamid-Harbatsevich/zend-lab)** | Zend Framework / PHP runtime architecture sandbox and experiments | PHP |
+| **[`Blowfish64`](https://github.com/Dziamid-Harbatsevich/Blowfish64)** | Desktop cryptography utility implementing the Blowfish symmetric block cipher | C#, WPF |
+| **[`CryptXi`](https://github.com/Dziamid-Harbatsevich/CryptXi)** | Native C++ implementation of the Blowfish block cipher encryption algorithm | C++ |
+| **[`Test_API_swagger`](https://github.com/Dziamid-Harbatsevich/Test_API_swagger)** | OpenAPI / Swagger API specification and contract testing sandbox | JavaScript, OpenAPI |
+| **[`fin-planner`](https://github.com/Dziamid-Harbatsevich/fin-planner)** | Personal finance planning and budgeting web application | TypeScript |
+
+---
+
 ## License
 
 Copyright © 2027 Dziamid Harbatsevich. All Rights Reserved. See [LICENSE](./LICENSE) for details.
