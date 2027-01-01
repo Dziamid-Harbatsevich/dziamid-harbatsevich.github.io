@@ -1,8 +1,8 @@
-# Dziamid Harbatsevich — Personal Engineering Portfolio (`audience=hiring`)
+# Dziamid Harbatsevich — Personal Engineering Portfolio
 
 > **Staff / Principal Software Engineer** | Go, PHP (OpenSwoole / Laravel), TypeScript / React & Distributed Systems
 
-Static edge frontend for [`dziamid-harbatsevich.github.io`](https://dziamid-harbatsevich.github.io), backed by a hybrid cloud-to-home-lab microservices architecture.
+Static edge frontend for [`dziamid-harbatsevich.github.io`](https://dziamid-harbatsevich.github.io), backed by a distributed edge-to-origin API architecture and a bilingual (EN/RU) engineering knowledge base.
 
 ---
 
@@ -11,7 +11,10 @@ Static edge frontend for [`dziamid-harbatsevich.github.io`](https://dziamid-harb
 - **Live Telemetry-Driven Canvas:** Integrates [`digital-rain-canvas`](https://www.npmjs.com/package/digital-rain-canvas) as an interactive ambient backdrop whose speed, color palette, and GPU standby state react in real time to upstream API latency and active backend pool telemetry.
 - **Multi-Node Routing Control Plane:** Lets visitors inspect and switch routing targets (`Auto | Cloud | Local`) on the fly via `X-Backend-Target` headers, with persistent preferences and real-time cross-tab synchronization via `BroadcastChannel`.
 - **Resilient Hiring Inquiry Funnel:** Direct recruiter contact flow with client-side validation, rate-limited API submission, clear delivery confirmation (`Stored On: cloud | local`), and graceful offline/messenger fallback when the upstream gateway is unreachable.
-- **Curated Engineering Case Studies & Stack Notes:** Showcases production architecture metrics, system design deep dives, and open-source work under strict `audience=hiring` isolation.
+- **Curated Engineering Case Studies & Stack Notes (`/stack-notes`):** Showcases production architecture metrics, system design deep dives, and indexed EN/RU technical documentation synced from verified trunk builds.
+- **Interactive Engineering Labs (Roadmap):**
+  - **AI Documentation Assistant (`Cmd+K`):** Semantic Q&A with source citations over `/stack-notes` served via the public API gateway.
+  - **Webhook Inspector & Replay Engine:** Interactive timeline UI for inspecting HMAC-signed delivery attempts, diagnosing failures, and replaying idempotent events.
 - **Zero-Secret Static Edge Delivery:** Runs purely as a static bundle on GitHub Pages with deterministic offline mock fixtures (`VITE_API_MODE=mock`) and zero exposed backend credentials.
 
 ---
@@ -21,19 +24,21 @@ Static edge frontend for [`dziamid-harbatsevich.github.io`](https://dziamid-harb
 - **UI Runtime:** React 19, TypeScript, Vite, Tailwind CSS, MobX
 - **Ambient Telemetry Stage:** Zero-dependency [`digital-rain-canvas`](https://www.npmjs.com/package/digital-rain-canvas) modulated live by upstream routing latency, active backend node role (`cloud` / `local`), and automatic GPU Standby Mode
 - **Edge Routing Control Plane:** Interactive `Auto | Cloud | Local` target switcher (`X-Backend-Target` header + `backend_target` persistence), cross-tab state sync via `BroadcastChannel`, and live health telemetry
-- **Audience Isolation & Safe Fallback:** Enforces strict `audience=hiring` scoping with zero B2B commercial funnel leakage, deterministic fallback content when unseeded, and offline fallback guidance when the upstream anchor is unreachable
+- **Resilient Fallback & Isolation:** Deterministic offline fixtures when unseeded and automatic direct-contact fallback if the upstream origin is unreachable
 
 ---
 
 ## Environment Configuration (`.env` Layering)
 
-API behavior is configured via Vite environment variables (no backend credentials or signing keys are ever exposed to the client):
+API and documentation behavior is configured via Vite environment variables (no backend credentials or signing keys are ever exposed to the client):
 
 | Variable | Description |
 | :--- | :--- |
 | `VITE_API_MODE` | `live` (connects to configured API base URL) or `mock` (deterministic offline fixtures) |
-| `VITE_API_BASE_URL` | Upstream edge gateway base URL (injected via CI secrets in production; defaults to `http://localhost:8080` locally) |
+| `VITE_API_BASE_URL` | Upstream API gateway base URL (injected via CI secrets in production; defaults to `http://localhost:8080` locally) |
 | `VITE_DEFAULT_BACKEND_TARGET` | Initial routing preference (`auto`, `cloud`, or `local`) |
+| `VITE_DEFAULT_DOCS_PATH` | Base path for `/stack-notes` documentation routes |
+| `VITE_DEFAULT_DOCS_URL` | Full canonical URL to the deployed `/stack-notes` site (supports future custom domain migration) |
 
 > Copy `.env.example` to `.env.local` (git-ignored) for local overrides.
 
@@ -67,4 +72,4 @@ npm run verify
 
 ## License
 
-Copyright © 2026 Dziamid Harbatsevich. All Rights Reserved. See [LICENSE](./LICENSE) for details.
+Copyright © 2027 Dziamid Harbatsevich. All Rights Reserved. See [LICENSE](./LICENSE) for details.

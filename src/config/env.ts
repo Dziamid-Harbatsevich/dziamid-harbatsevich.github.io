@@ -19,6 +19,11 @@ const authorGithubUrl = requireEnv('VITE_AUTHOR_GITHUB_URL').replace(/\/+$/, '')
 const githubHandle = authorGithubUrl.split('/').filter(Boolean).pop() ?? '';
 const siteUrl = requireEnv('VITE_SITE_URL').replace(/\/+$/, '');
 
+const defaultDocsPathRaw = requireEnv('VITE_DEFAULT_DOCS_PATH');
+const defaultDocsPath = defaultDocsPathRaw.startsWith('/')
+  ? defaultDocsPathRaw
+  : `/${defaultDocsPathRaw}`;
+
 export const APP_ENV = {
   apiMode: rawMode as 'live' | 'mock',
   apiBaseUrl: requireEnv('VITE_API_BASE_URL').replace(/\/+$/, ''),
@@ -31,7 +36,8 @@ export const APP_ENV = {
   githubDisplay: 'https://github.com/' + githubHandle,
   authorLinkedinUrl: requireEnv('VITE_AUTHOR_LINKEDIN_URL').replace(/\/+$/, ''),
   defaultRoleFocus: requireEnv('VITE_DEFAULT_ROLE_FOCUS'),
-  defaultDocsPath: requireEnv('VITE_DEFAULT_DOCS_PATH'),
+  defaultDocsPath,
+  defaultDocsUrl: `${siteUrl}${defaultDocsPath}`,
   experienceYears: requireEnv('VITE_EXPERIENCE_YEARS'),
   educationBadge: requireEnv('VITE_EDUCATION_BADGE'),
   publicReposBadge: requireEnv('VITE_PUBLIC_REPOS_BADGE'),
