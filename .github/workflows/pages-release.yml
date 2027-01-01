@@ -53,6 +53,7 @@ jobs:
             VITE_AUTHOR_LINKEDIN_URL
             VITE_DEFAULT_ROLE_FOCUS
             VITE_DEFAULT_DOCS_PATH
+            VITE_DEFAULT_DOCS_URL
             VITE_AVATAR_URL
             VITE_UNIVERSITY_NAME
             VITE_LOCATION_CITY
