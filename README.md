@@ -101,4 +101,4 @@ npm run verify
 
 ## License
 
-Copyright © 2027 Dziamid Harbatsevich. All Rights Reserved. See [LICENSE](./LICENSE) for details.
+Copyright © 2026–2027 Dziamid Harbatsevich. All Rights Reserved. See [LICENSE](./LICENSE) for details.
