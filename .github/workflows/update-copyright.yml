@@ -1,0 +1,36 @@
+name: Annual Copyright Year Rollover
+
+on:
+  schedule:
+    - cron: '5 0 1 1 *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  rollover-copyright:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v6
+        with:
+          ref: main
+
+      - name: Update copyright year range in README.md
+        run: |
+          CURRENT_YEAR="$(date -u +%Y)"
+          if [ "$CURRENT_YEAR" -gt 2026 ] && [ -f README.md ]; then
+            sed -i -E "s/(Copyright (\(c\)|©) )2026(–[0-9]{4})?/\12026–${CURRENT_YEAR}/g; s/(Copyright (\(c\)|©) )${CURRENT_YEAR}/\12026–${CURRENT_YEAR}/g" README.md
+          fi
+
+      - name: Commit and push if README.md changed
+        run: |
+          if ! git diff --quiet README.md; then
+            CURRENT_YEAR="$(date -u +%Y)"
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add README.md
+            git commit -m "chore(docs): update README copyright year to 2026–${CURRENT_YEAR}"
+            git push origin main
+          fi
