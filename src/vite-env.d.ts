@@ -14,6 +14,7 @@ interface ImportMetaEnv {
   readonly VITE_AUTHOR_LINKEDIN_URL?: string;
   readonly VITE_DEFAULT_ROLE_FOCUS?: string;
   readonly VITE_DEFAULT_DOCS_PATH?: string;
+  readonly VITE_DEFAULT_DOCS_URL?: string;
   readonly VITE_AVATAR_URL?: string;
   readonly VITE_UNIVERSITY_NAME?: string;
   readonly VITE_LOCATION_CITY?: string;
